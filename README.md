@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Team Lead · Backend · AI · Infra Integration</b>
+  <b>Team Lead · Backend · AI · Infra Integration · PO/PM · Presentation</b>
 </p>
 
 <p align="center">
