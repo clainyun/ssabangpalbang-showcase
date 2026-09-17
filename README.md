@@ -373,23 +373,8 @@ RAG 기반 챗봇을 연결했습니다.
 - GPS 임장 시작 정책 및 150m → 1km 조정
 - AI Checklist Fallback · Catalog 선택 구조
 - AI Report 결정적 처리 · 근거 검증 · Worker · Lease 계약
-- GCP 서버 · 데이터 · 도메인 이전
+- AWS EC2 서버 회수에 대응해 GCP 서버 · 데이터 · 도메인 이전
 - 팀 개발 · 운영 · 릴리즈 기준 정리
-
-### 역할 경계를 명확히 했습니다
-
-팀 프로젝트인 만큼 모든 코드를 개인 성과로 설명하지 않습니다.
-
-| 영역 | 개인 역할 |
-|---|---|
-| **STT Transactional Outbox** | Dual-write 위험 정의 · 도입 제안 · 구조 설계 · 기술 결정 |
-| **STT Outbox 실제 코드** | 팀원 구현 |
-| **Embedding / pgvector 차원 변경** | 모델·차원 공동 결정 |
-| **Frontend UI / Component** | 팀 전체 구현 · 개인 UI 구현으로 귀속하지 않음 |
-| **Backend Lease API** | 계약 설계 · Worker 구현 · 통합 E2E 담당, Backend 구현은 팀원 |
-
-> 팀장으로서 중요한 것은 모든 코드를 직접 작성하는 것이 아니라,  
-> **구성요소 사이의 실패 조건과 완료 기준을 공통 언어로 만드는 것**이라고 생각했습니다.
 
 ---
 
